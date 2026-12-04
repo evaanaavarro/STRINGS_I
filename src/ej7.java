@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class ej7 {
+    public static void main(String[] args) {
+
+        Scanner teclado = new Scanner(System.in);
+
+        System.out.println("Indica cual de las siguientes opciones no es un tipo primitivo en Java:");
+        System.out.println("a. int");
+        System.out.println("b. char");
+        System.out.println("c. boolean");
+        System.out.println("d. String");
+
+        String respuesta = teclado.nextLine().toLowerCase();
+
+        if (respuesta.length() != 1 || !"abcd".contains(respuesta)) {
+            System.out.println("Respuesta no válida: a, b, c, d");
+        } else {
+            if (respuesta.equals("d")) {
+                System.out.println("Respuesta correcta!");
+            } else {
+                System.out.println("Respuesta incorrecta, la respuesta correcta es: d");
+            }
+        }
+    }
+}
